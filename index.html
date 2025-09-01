@@ -431,6 +431,89 @@
         grid-template-columns: 1fr;
       }
     }
+
+/* Tablets and smaller laptops */
+@media (max-width: 992px) {
+  body {
+    font-size: 15px;
+  }
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .about, .skills, .projects, .contact {
+    padding: 30px 20px;
+  }
+  .about img {
+    max-width: 80%;
+  }
+
+
+/* Mobile devices */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about img {
+    width: 200px;
+    margin-bottom: 15px;
+  }
+  .skills .skill-bars {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .projects .project-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact form {
+    width: 100%;
+  }
+}
+
+/* Small mobile phones */
+@media (max-width: 480px) {
+  body {
+    font-size: 13px;
+  }
+  header h1 {
+    font-size: 20px;
+  }
+  header p {
+    font-size: 14px;
+  }
+  nav ul {
+    gap: 6px;
+  }
+  .about img {
+    width: 150px;
+  }
+  .skills h2, .projects h2, .contact h2 {
+    font-size: 18px;
+  }
+  .projects .project-card {
+    padding: 10px;
+    font-size: 13px;
+  }
+  footer {
+    font-size: 12px;
+    padding: 10px;
+  }
+}
+}
   </style>
 </head>
 <body>
